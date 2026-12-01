@@ -7,7 +7,9 @@ A productivity web app for students — built to manage study, personal tasks, h
 ![Embarko](https://img.shields.io/badge/Deployed-Embarko-C9A84C?style=flat)
 
 **Live:** https://flow-webapp.embarko.app
+
 **Demo Video 1:** https://youtu.be/8FS3sm3wg-Y?si=uJkcCL-H3UKH7Fsf
+
 **Demo Video 2:** https://youtube.com/shorts/DJKYNt-I0uk?si=0u5olivBboj9dK5x
 
 ---
