@@ -1,0 +1,163 @@
+/* ─── Layout shell ─────────────────────────────────────────────────────────── */
+
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+.sidebar {
+  display: none;
+}
+
+.bottom-nav-wrap {
+  display: block;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+  padding-bottom: 64px;
+}
+
+/* ─── Screen padding helpers ───────────────────────────────────────────────── */
+
+.screen-pad {
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.content-center,
+.content-narrow,
+.content-timer,
+.content-note {
+  width: 100%;
+  max-width: none;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.subject-card {
+  min-width: 120px;
+  width: 120px;
+  height: 100px;
+}
+
+.calendar-layout {
+  display: block;
+  width: 100%;
+}
+
+.calendar-col-left,
+.calendar-col-right {
+  width: 100%;
+}
+
+.calendar-col-right {
+  margin-top: 24px;
+}
+
+.note-editor-shell {
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.home-workspace-row {
+  gap: 16px;
+}
+
+@media (min-width: 769px) {
+  .sidebar {
+    display: flex;
+    flex-direction: column;
+    width: 220px;
+    flex-shrink: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    background: var(--surface);
+    border-right: 1px solid var(--border);
+    z-index: 100;
+  }
+
+  .bottom-nav-wrap {
+    display: none;
+  }
+
+  .main-content {
+    margin-left: 220px;
+    padding-bottom: 0;
+  }
+
+  .screen-pad {
+    padding-left: 48px;
+    padding-right: 48px;
+  }
+
+  .content-center {
+    max-width: 900px;
+  }
+
+  .content-narrow {
+    max-width: 600px;
+  }
+
+  .content-timer {
+    max-width: 500px;
+  }
+
+  .content-note {
+    max-width: 800px;
+  }
+
+  .notes-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .subject-card {
+    min-width: 160px;
+    width: 160px;
+    height: 110px;
+  }
+
+  .calendar-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 32px;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .calendar-col-left {
+    flex: 11 1 0;
+    min-width: 0;
+  }
+
+  .calendar-col-right {
+    flex: 9 1 0;
+    min-width: 0;
+    margin-top: 0;
+  }
+
+  .home-workspace-row {
+    gap: 24px;
+  }
+
+  .note-editor-shell {
+    padding-left: 48px;
+    padding-right: 48px;
+  }
+}
+
+/* Keep Lucide icons light and consistent throughout the app. */
+.lucide {
+  stroke-width: 1.75;
+}

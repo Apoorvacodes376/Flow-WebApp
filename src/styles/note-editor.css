@@ -1,0 +1,31 @@
+/* contentEditable placeholder */
+.note-editor:empty::before {
+  content: 'Start writing...';
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+/* checkbox styling inside editor */
+.note-editor input[type="checkbox"] {
+  accent-color: var(--accent);
+  width: 16px;
+  height: 16px;
+  margin-right: 8px;
+  cursor: pointer;
+  vertical-align: middle;
+}
+
+.note-editor h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  color: var(--text);
+  margin: 8px 0 4px;
+}
+
+.note-editor ul {
+  padding-left: 20px;
+}
+
+.note-editor li {
+  margin: 2px 0;
+}
